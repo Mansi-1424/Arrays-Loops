@@ -1,0 +1,79 @@
+# Payment Queue Cleaner – UI Resource File
+
+---
+
+## Font Family
+
+- **Primary Font:** Inter, sans-serif
+- **Usage:** Body text, inputs, buttons, values
+- **Style:** Clean, modern, readable
+
+---
+
+## Colors Used
+
+### Background Colors
+- **Main Background:** `#0f172a`
+- **Card Background:** `rgba(255, 255, 255, 0.05)`
+
+---
+
+### Accent Colors
+- **Primary Button Gradient:** `#38bdf8 → #2563eb`
+- **Zero Transaction Highlight:** `#7c2d12`
+
+---
+
+### Text Colors
+- **Primary Text:** `#ffffff`
+- **Secondary Text:** `rgba(255, 255, 255, 0.6)`
+
+---
+
+## Text Properties
+
+### Heading
+- Font Size: `1.8rem`
+- Font Weight: `700`
+- Text Align: Center
+
+---
+
+### Subtitle
+- Font Size: `0.9rem`
+- Opacity: `0.6`
+- Text Align: Center
+
+---
+
+### Input Text
+- Font Size: `1rem`
+- Padding: `14px`
+- Border Radius: `10px`
+
+---
+
+### Button Text
+- Font Weight: `700`
+- Text Transform: Default
+- Cursor: Pointer
+
+---
+
+## Visual Effects
+
+- **Backdrop Filter:** `blur(12px)`
+- **Border Radius:** `20px`
+- **Box Shadow:** `0 15px 40px rgba(0, 0, 0, 0.5)`
+- **Hover Effect:** Slight opacity change on button
+
+---
+
+## UI Design Goal
+
+- Minimal and professional appearance
+- Clear separation of valid and zero transactions
+- Responsive and user-friendly interaction
+- Focus on clarity over complexity
+
+---

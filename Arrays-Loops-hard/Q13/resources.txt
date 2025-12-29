@@ -1,0 +1,25 @@
+ UI Design Resources - Courier Optimizer
+
+Font Family:
+- Primary: 'Inter', sans-serif (Professional and readable)
+- Secondary: 'Roboto Mono', monospace (For array and index display)
+
+Color Palette:
+- Background: #f1f5f9 (Light Slate - Clean and airy)
+- Card Background: #ffffff (White)
+- Primary Accent: #4f46e5 (Indigo - Trustworthy and modern)
+- Secondary Accent: #ec4899 (Pink - For highlighting the path)
+- Path Color: #10b981 (Emerald - Succesful path)
+- Text Main: #0f172a (Dark Slate)
+- Text Muted: #64748b (Slate)
+
+Text Properties:
+- Title: 28px, semi-bold, 600, Indigo
+- Description: 15px, regular, 400, Slate gray
+- Result Number: 48px, bold, 800, Indigo
+
+UI Elements:
+- Box Shadow: Smooth 0 10px 15px -3px rgba(0,0,0,0.1)
+- Border Radius: 16px (Main card), 8px (Buttons/Inputs)
+- Hub Tiles: Square blocks with index and range indicators
+- Animation: Subtle slide-up for result card

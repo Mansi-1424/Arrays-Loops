@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Warehouse Inventory Queue</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="dashboard">
+  <h1>🏭 Warehouse Inventory Queue</h1>
+  <p class="subtitle">Validated Delete & Smart Sorting System</p>
+
+  <!-- BIG INPUT -->
+  <div class="input-zone">
+    <input
+      type="text"
+      id="itemInput"
+      placeholder="Enter item name to add or delete"
+    />
+  </div>
+
+  <!-- ACTION BUTTONS -->
+  <div class="action-zone">
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="deleteItem()">Delete Item</button>
+  </div>
+
+  <!-- SORTING CONTROLS -->
+  <div class="sort-zone">
+    <button onclick="sortAZ()">Sort A → Z</button>
+    <button onclick="sortZA()">Sort Z → A</button>
+  
+  </div>
+
+  <!-- DISPLAY -->
+  <div class="display-zone">
+    <h2>Inventory Items</h2>
+    <div id="inventoryDisplay"></div>
+  </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

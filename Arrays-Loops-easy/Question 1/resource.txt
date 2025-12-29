@@ -1,0 +1,65 @@
+Topic: Access Array Element by Index
+
+HTML (What was used & why)
+
+A container element to group content
+
+Text elements to display output values
+
+A button to trigger the action
+
+Unique IDs assigned to elements so JavaScript can access them
+
+Purpose:
+HTML provides the structure and elements that JavaScript interacts with.
+
+CSS (What was used & why)
+
+Basic styling for readability
+
+Background color to separate content visually
+
+Padding and margin to create spacing
+
+Button styling for user interaction feedback
+
+Purpose:
+CSS improves visual clarity but does not affect logic.
+
+JavaScript (What was used & why)
+Array Concepts
+
+A simple array containing numeric values
+
+Index-based access (first index and last index)
+
+Using array length to calculate last position
+
+DOM Manipulation Concepts
+
+Selecting elements using their IDs
+
+Listening for a user action (button click)
+
+Updating text content dynamically
+
+Purpose:
+JavaScript connects user interaction with array logic and updates the UI.
+
+Core Concepts Reinforced
+
+Arrays are zero-indexed
+
+The first element is always at index 0
+
+The last element is found using array length - 1
+
+DOM manipulation allows JavaScript to change what users see
+
+What Students Should Focus On
+
+Understanding why index starts at 0
+
+Difference between array data and displayed data
+
+Flow: User action → JavaScript logic → DOM update

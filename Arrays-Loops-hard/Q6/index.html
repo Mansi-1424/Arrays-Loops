@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Product Exclusion Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Product Exclusion Calculator</h1>
+            <p class="subtitle">
+                Each value shows the product of all other values.
+            </p>
+        </header>
+
+        <section class="main-card">
+            <div class="input-group">
+                <input type="text" id="arrayInput" placeholder="Example: 1, 2, 3, 4" autocomplete="off" />
+                <div class="button-group">
+                    <button id="calculateBtn" class="primary-btn">Calculate</button>
+                    <button id="clearBtn" class="secondary-btn">Clear</button>
+                </div>
+            </div>
+        </section>
+
+        <div id="resultSection" class="result-section">
+            <div class="section-header">
+                <h2>Result</h2>
+                <button id="copyBtn" class="text-btn">Copy Output</button>
+            </div>
+            <div id="resultGrid" class="result-grid"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

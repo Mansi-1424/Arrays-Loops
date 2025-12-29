@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+    padding: 40px;
+}
+
+/* Card */
+.box {
+    background: #ffffff;
+    padding: 25px;
+    width: 420px;
+    border-radius: 12px;
+    margin: 10% auto;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading */
+.box h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Input field */
+input {
+    padding: 10px;
+    width: 220px;
+    margin-right: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #007bff;
+}
+
+/* Button */
+button {
+    padding: 10px 18px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Paragraph text */
+p {
+    font-size: 18px;
+    margin-top: 18px;
+    color: #444;
+}

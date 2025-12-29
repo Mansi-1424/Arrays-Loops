@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peak/Base Inventory Balancer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Peak/Base Balancer</h1>
+            <p>Rearrange stock to alternate between Maximum and Minimum weights.</p>
+        </header>
+
+        <section class="card input-section">
+            <div class="input-group">
+                <label for="arrayInput">Inventory Weights (CSV)</label>
+                <input type="text" id="arrayInput" placeholder="e.g., 10, 20, 30, 40, 50, 60"
+                    value="10, 20, 30, 40, 50, 60">
+                <span class="hint">Enter numbers separated by commas</span>
+            </div>
+            <button id="solveBtn" class="primary-btn">Generate Balanced Sequence</button>
+        </section>
+
+        <section class="card result-section" id="resultSection" style="display: none;">
+            <div class="result-header">
+                <h2>Balanced Sequence</h2>
+                <span class="badge" id="countBadge">Items: 0</span>
+            </div>
+
+            <div class="visualizer" id="visualizer">
+                <!-- Sorted cards go here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

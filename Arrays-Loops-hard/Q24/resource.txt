@@ -1,0 +1,87 @@
+FONT RESOURCES
+--------------
+Font Family:
+- Outfit
+- Source: Google Fonts
+- Weights Used: 400 (Regular), 600 (Semi-Bold), 800 (Extra-Bold)
+
+--------------------------------------------------
+
+COLOR PALETTE
+--------------
+Background Colors:
+- #020617 (Primary dark base)
+- #0f172a (Dark blue overlay)
+- #1e293b (Secondary background)
+
+Gradient Usage:
+- Linear gradients for containers and buttons
+- Radial gradient for page background
+
+--------------------------------------------------
+
+TEXT COLORS
+------------
+Primary Text:
+- #e5e7eb (Light gray)
+
+Input Text:
+- #f8fafc (Near white)
+
+Label Text:
+- #93c5fd (Soft blue)
+
+Secure Text:
+- #4ade80 (Green)
+- Glow animation applied
+
+Insecure Text:
+- #f87171 (Red)
+
+--------------------------------------------------
+
+UI COMPONENT STYLES
+-------------------
+Containers:
+- Border Radius: 22px – 30px
+- Box Shadow: Heavy depth shadows for glassmorphism effect
+
+Buttons:
+- Gradient: #22d3ee → #38bdf8
+- Hover effects: Scale + glow shadow
+
+Inputs:
+- Background: #020617
+- Rounded corners
+- No borders
+
+--------------------------------------------------
+
+ANIMATIONS & TRANSITIONS
+------------------------
+Page Load:
+- Fade-in
+- TranslateY
+- Scale animation
+
+Hover Effects:
+- Subtle lift (translateY)
+- Smooth transition timing
+
+Popup Effects:
+- Scale-in animation
+- Opacity transition
+- Background blur using backdrop-filter
+
+--------------------------------------------------
+
+DESIGN STYLE
+-------------
+Theme:
+- Cyber / Futuristic
+- Secure system dashboard
+
+Visual Techniques:
+- Glassmorphism
+- Neon glow highlights
+- Smooth motion-based feedback

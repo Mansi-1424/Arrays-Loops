@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>City Services Queue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="city-panel">
+  <h1>🌆 City Services Queue</h1>
+  <p class="subtitle">Smart City Request Handling System</p>
+
+  <!-- BIG INPUT -->
+  <div class="input-box">
+    <input
+      type="text"
+      id="serviceInput"
+      placeholder="Enter service request (example: Water Issue)"
+    />
+  </div>
+
+  <!-- ACTION BUTTONS -->
+  <div class="action-box">
+  <button onclick="addRequest()">Add Request</button>
+  <button onclick="addEmergency()">Emergency Add</button>
+  <button onclick="deleteUnique()">Delete </button>
+  <button onclick="sortQueue()">Sort Queue</button>
+</div>
+
+
+  <!-- DISPLAY -->
+  <div class="display-box">
+    <h2>Current Requests</h2>
+    <div id="queueDisplay"></div>
+
+    <div class="report">
+    
+      <p><strong>String:</strong> <span id="stringView"></span></p>
+      <!-- <p><strong>Locale:</strong> <span id="localeView"></span></p> -->
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

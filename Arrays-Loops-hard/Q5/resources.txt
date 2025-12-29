@@ -1,0 +1,16 @@
+Font Family:
+- Headings: 'Outfit', sans-serif (Weights: 600, 700)
+- Body: 'Inter', sans-serif (Weights: 400, 500)
+
+Color Palette:
+- Accent 1: Emerald (#10b981)
+- Accent 2: Teal (#0d9488)
+- Background: Slate (#0f172a)
+- Card BG: rgba(30, 41, 59, 0.4)
+- Text Primary: #f8fafc
+- Text Secondary: #94a3b8
+
+UI Style:
+- Glassmorphism: Backdrop filter blur (16px), subtle white border (0.1 alpha)
+- Shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3)
+- Animations: Float globes, Fade in content, Staggered list items

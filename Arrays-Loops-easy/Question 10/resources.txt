@@ -1,0 +1,11 @@
+Font Family: 'Outfit', sans-serif
+Primary Color: #4f46e5 (Indigo 600)
+Secondary Color: #7e22ce (Purple 700)
+Background Color: #f8fafc (Slate 50)
+Card Background: #ffffff (White)
+Text Color: #1e293b (Slate 800)
+
+Text Properties:
+- Headers: Bold, 2rem+, 'Outfit'
+- Body: 1rem, 'Outfit', line-height 1.6
+- Code: 'Fira Code', monospace

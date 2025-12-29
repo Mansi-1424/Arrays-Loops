@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Grade Distribution Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>📊 Grade Distribution Analyzer</h1>
+        <p class="subtitle">
+            Visualize student performance instantly
+        </p>
+
+        <div class="input-card">
+            <label>Enter student marks (0–100)</label>
+            <input type="text" id="marksInput" placeholder="Example: 85, 72, 91, 60, 48, 88, 35" />
+            <button id="analyzeBtn">Analyze Grades</button>
+        </div>
+
+        <div class="result-card" id="resultCard">
+            <h2>Grade Summary</h2>
+            <div id="output">Waiting for marks...</div>
+        </div>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+
+</html>

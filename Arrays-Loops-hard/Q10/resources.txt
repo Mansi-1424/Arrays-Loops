@@ -1,0 +1,21 @@
+Font Family:
+- Headings: 'Outfit', sans-serif (Weights: 600, 700)
+- Body: 'Inter', sans-serif (Weights: 400, 500)
+
+Color Palette:
+- Accent 1: Gold (#fbbf24)
+- Accent 2: Amber (#f59e0b)
+- Background: Midnight Slate (#0f172a / #020617)
+- Card BG: rgba(15, 23, 42, 0.6)
+- Text Primary: #f8fafc
+- Text Secondary: #94a3b8
+
+Text Properties:
+- Headings: Weight 600-700, Letter Spacing 0.5px
+- Body: Weight 400-500, Line Height 1.6
+
+UI Style:
+- Glassmorphism: Backdrop filter blur (20px), subtle gold border (rgba(251, 191, 36, 0.2))
+- Shadow: 0 10px 40px rgba(0, 0, 0, 0.5)
+- Animations: Floating Gold globes, staggered entrance for arranged items
+旋

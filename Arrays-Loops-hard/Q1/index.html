@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Progress Analyzer</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-chart-line"></i> Fitness Progress Analyzer</h1>
+            <p class="subtitle">Identify the longest streak of daily improvement from user activity data.</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="input-header">
+                    <h2><i class="fas fa-running"></i> Enter daily performance scores</h2>
+                    <!-- <div class="example">Example: 12,14,15,10,11,12,13</div> -->
+                </div>
+                
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <i class="fas fa-chart-bar input-icon"></i>
+                        <input type="text" id="scores-input" placeholder="Enter comma-separated scores (e.g., 12,14,15,10,11,12,13)">
+                    </div>
+                    <button id="analyze-btn">
+                        <i class="fas fa-search"></i> Analyze Progress
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-section">
+                <h2><i class="fas fa-clipboard-list"></i> Analysis Result</h2>
+                <div class="result-card">
+                    <div id="result-content">
+                        <div class="waiting-state">
+                            <i class="fas fa-hourglass-half"></i>
+                            <p>Waiting for data...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="visualization-section">
+                    <h3><i class="fas fa-chart-area"></i> Progress Visualization</h3>
+                    <div class="chart-container">
+                        <canvas id="progress-chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h3><i class="fas fa-tachometer-alt"></i> Performance Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="stat-value" id="longest-streak">0</div>
+                            <div class="stat-label">Longest Streak</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-calendar-day"></i>
+                            </div>
+                            <div class="stat-value" id="total-days">0</div>
+                            <div class="stat-label">Total Days</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                            <div class="stat-value" id="improvement-count">0</div>
+                            <div class="stat-label">Improvement Days</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-percentage"></i>
+                            </div>
+                            <div class="stat-value" id="improvement-percentage">0%</div>
+                            <div class="stat-label">Improvement Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Fitness Progress Analyzer &copy; 2026 | Track your daily improvement streaks</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>

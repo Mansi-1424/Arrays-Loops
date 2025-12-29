@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Scheduler</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Meeting Scheduler</h1>
+            <p>Optimize your schedule by merging overlapping meetings (24-hour format).</p>
+        </header>
+
+        <section class="card input-section">
+            <div class="input-group">
+                <label for="intervalInput">Booked Meeting Times</label>
+                <input type="text" id="intervalInput" placeholder="e.g., 09-11; 10-12; 13-15; 16-17">
+                <span class="hint">Format: <code>HH-HH; HH-HH; ...</code> (24h clock, minutes optional:
+                    09:30-11:15)</span>
+            </div>
+            <button id="solveBtn" class="primary-btn">Optimize Schedule</button>
+        </section>
+
+        <section class="card result-section" id="resultSection" style="display: none;">
+            <div class="result-header">
+                <h2>Optimized Blocks</h2>
+                <span class="badge" id="countBadge">Blocks: 0</span>
+            </div>
+            <div class="output-text">
+                <p>Busy Blocks: <span id="outputArray" class="highlight"></span></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Second Smallest Element</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            padding: 40px;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            padding: 8px 16px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        p {
+            font-size: 18px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>Find Second Smallest Element</h2>
+        <p><strong>Array:</strong> [12, 5, 8, 20, 3, 10]</p>
+
+        <button onclick="findSecondSmallest()">Find</button>
+
+        <p id="result"></p>
+    </div>
+
+    <script>
+        function findSecondSmallest() {
+            let arr = [12, 5, 8, 20, 3, 10];
+
+            if (arr.length < 2) {
+                document.getElementById("result").innerText =
+                    "Array must have at least two elements.";
+                return;
+            }
+
+            let smallest = Infinity;
+            let secondSmallest = Infinity;
+
+            for (let i = 0; i < arr.length; i++) {
+                if (arr[i] < smallest) {
+                    secondSmallest = smallest;
+                    smallest = arr[i];
+                }
+                else if (arr[i] > smallest && arr[i] < secondSmallest) {
+                    secondSmallest = arr[i];
+                }
+            }
+
+            document.getElementById("result").innerText =
+                "Second Smallest Element is: " + secondSmallest;
+        }
+    </script>
+
+</body>
+
+</html>

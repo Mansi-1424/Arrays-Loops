@@ -1,0 +1,26 @@
+Topic: Add Element Using push() – UI Styling Reference
+
+-----------------------------------------
+Font Properties
+-----------------------------------------
+- Font family for consistent typography
+- Font size for headings and output text
+- Font weight to highlight important labels
+
+-----------------------------------------
+Color Usage
+-----------------------------------------
+- Soft gradient background for the page
+- White background for content container
+- Primary blue color for action button
+- Dark gray shades for readable text
+
+-----------------------------------------
+Text & Visual Styling
+-----------------------------------------
+- Center-aligned text for clarity
+- Spacing between text elements
+- Clear contrast between background and text
+- Consistent text color hierarchy
+
+

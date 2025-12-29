@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signal Integrity Verification</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="system">
+  <h1>🛰️ Signal Integrity Verification</h1>
+  <p class="subtitle">Palindrome-based transmission validation</p>
+
+  <div class="input-panel">
+    <label>Enter signal codes</label>
+    <input
+      type="text"
+      id="signalInput"
+      placeholder="Example: 121, 345, 989, 402, 1331"
+    />
+    <button id="verifyBtn">Run Integrity Scan</button>
+  </div>
+
+  <div class="result-panel">
+    <h2>Scan Results</h2>
+    <div id="validSignals"></div>
+    <div id="invalidSignals"></div>
+  </div>
+</div>
+<div class="signal-popup-overlay" id="signalPopup">
+  <div class="signal-popup">
+    <h2>🟢 Signal Verified</h2>
+    <p id="signalPopupText"></p>
+    <button id="closeSignalPopup">Close</button>
+  </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

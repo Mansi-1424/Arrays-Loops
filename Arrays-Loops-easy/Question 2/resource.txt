@@ -1,0 +1,57 @@
+Topic: Find Second Smallest Element in an Array
+HTML (What was used & why)
+
+A container element to visually group the content
+
+A heading to describe the task
+
+A static array display so users know the input values
+
+A button to trigger the calculation
+
+A result area with a unique identifier for dynamic output
+
+Purpose:
+HTML defines the structure and provides elements that JavaScript can update.
+
+CSS (What was used & why)
+
+Page-level styling for background and font
+
+A centered content box for better UI focus
+
+Padding and border radius to improve readability
+
+Button styling to indicate interactivity
+
+Box shadow to visually separate content from background
+
+Purpose:
+CSS enhances presentation and user experience without affecting logic.
+
+JavaScript (What was used & why)
+Array Handling
+
+A predefined numeric array
+
+Length validation to ensure meaningful computation
+
+Sequential traversal of array elements
+
+Logic Concepts
+
+Use of comparison variables to track values
+
+Updating values dynamically based on conditions
+
+Avoiding built-in sorting to strengthen logical thinking
+
+DOM Manipulation
+
+Selecting an output element using its identifier
+
+Updating displayed text after computation
+
+Triggering logic via a button click
+
+

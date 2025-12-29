@@ -1,0 +1,21 @@
+Font Family:
+- Headings: 'Outfit', sans-serif (Weights: 600, 700)
+- Body: 'Inter', sans-serif (Weights: 400, 500)
+
+Color Palette:
+- Accent 1: Fuchsia (#d946ef)
+- Accent 2: Pink (#ec4899)
+- Background: Slate (#0f172a)
+- Card BG: rgba(30, 41, 59, 0.4)
+- Text Primary: #f8fafc
+- Text Secondary: #94a3b8
+
+Text Properties:
+- Headings: Weight 600-700, Letter Spacing 0.4px
+- Body: Weight 400-500, Line Height 1.6
+- Labels: Font Size 12-14px, Uppercase
+
+UI Style:
+- Glassmorphism: Backdrop filter blur (16px), subtle border
+- Shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3)
+- Animations: Floating Fuchsia globes, fade-in transition, staggered result list

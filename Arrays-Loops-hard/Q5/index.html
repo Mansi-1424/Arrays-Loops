@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Election Majority Finder</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <!-- Background -->
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>Election Majority Finder</h1>
+            <p>Cast votes for fixed candidates and declare the final result.</p>
+        </header>
+
+        <!-- Voting Section -->
+        <section class="card input-section">
+            <h2>Cast Your Vote</h2>
+
+            <div class="vote-buttons">
+                <button id="voteA" class="primary-btn">Vote Candidate A</button>
+                <button id="voteB" class="primary-btn">Vote Candidate B</button>
+                <button id="voteC" class="primary-btn">Vote Candidate C</button>
+                <button id="voteD" class="primary-btn">Vote Candidate D</button>
+            </div>
+
+            <button id="declareResult" class="primary-btn declare-btn">
+                Declare Result
+            </button>
+
+            <p class="hint">Voting continues until result is declared.</p>
+        </section>
+
+        <!-- Result Section -->
+        <section class="card result-section" id="resultSection" style="display:none;">
+            <div class="result-header">
+                <h2>Election Result</h2>
+                <span class="badge" id="majorityBadge">Winner: None</span>
+            </div>
+
+            <p id="resultText">Votes are being counted...</p>
+
+            <div class="visualizer" id="visualizer">
+                <!-- Vote bars injected by JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>

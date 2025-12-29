@@ -1,0 +1,26 @@
+Topic: Check Value Exists Using includes() 
+
+-----------------------------------------
+Font Properties
+-----------------------------------------
+- Font family for clean typography
+- Font size for readable output text
+- Font weight for headings and labels
+
+-----------------------------------------
+Color Usage
+-----------------------------------------
+- Soft gradient background for the page
+- White background for the content container
+- Primary blue color for the action button
+- Dark gray tones for text readability
+
+-----------------------------------------
+Text & Visual Styling
+-----------------------------------------
+- Center-aligned text for clarity
+- Proper spacing between text elements
+- Clear contrast between text and background
+- Consistent text hierarchy
+
+

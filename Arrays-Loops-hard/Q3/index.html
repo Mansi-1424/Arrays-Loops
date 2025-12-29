@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find All Pairs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Find All Pairs</h1>
+            <p>Find unique pairs in an array that sum up to a target value.</p>
+        </header>
+
+        <section class="card input-section">
+            <div class="input-group">
+                <label for="arrayInput">Array Elements</label>
+                <input type="text" id="arrayInput" placeholder="e.g., 10, 2, 8, 3, 7, 5" value="1, 2, 3, 4, 5">
+                <span class="hint">Comma separated numbers</span>
+            </div>
+
+            <div class="input-group">
+                <label for="targetInput">Target Sum</label>
+                <input type="number" id="targetInput" placeholder="e.g., 10" value="5">
+            </div>
+
+            <button id="solveBtn" class="primary-btn">Find Pairs</button>
+        </section>
+
+        <section class="card result-section" id="resultSection" style="display: none;">
+            <div class="result-header">
+                <h2>Found Pairs</h2>
+                <span class="badge" id="countBadge">Count: 0</span>
+            </div>
+            <div class="visualizer" id="visualizer">
+                <!-- Pairs will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

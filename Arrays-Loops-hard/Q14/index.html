@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestoLog | Stock Max Profit Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>InvestoLog</h1>
+            <p class="subtitle">EcoCoin Performance Analyzer</p>
+        </header>
+
+        <main>
+            <section class="input-section glass">
+                <h2>Analyze Prices</h2>
+                <div class="input-group">
+                    <input type="text" id="priceInput" placeholder="Enter daily prices (e.g. 7, 1, 5, 3, 6, 4)"
+                        autocomplete="off">
+                    <button id="analyzeBtn">Analyze</button>
+                </div>
+
+            </section>
+
+            <section class="results-section">
+                <div class="result-cards">
+                    <div class="card glass" id="maxProfitCard">
+                        <span class="label">Max Profit</span>
+                        <div class="value" id="maxProfitValue">$0</div>
+                    </div>
+                    <div class="card glass" id="buyDayCard">
+                        <span class="label">Buy Day</span>
+                        <div class="value" id="buyDayValue">-</div>
+                    </div>
+                    <div class="card glass" id="sellDayCard">
+                        <span class="label">Sell Day</span>
+                        <div class="value" id="sellDayValue">-</div>
+                    </div>
+                </div>
+
+                <div class="chart-container glass">
+                    <h3>Price Trend & Strategy</h3>
+                    <div id="visualization" class="visualization">
+                        <p class="empty-state">Enter prices to see visualization</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 InvestoLog AI Insights</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

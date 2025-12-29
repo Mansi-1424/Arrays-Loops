@@ -1,0 +1,23 @@
+Design Resources - InvestoLog (Q14)
+
+Font Family:
+- Primary: 'Outfit', sans-serif (Google Fonts)
+- Secondary: 'Inter', sans-serif
+
+Colors:
+- Background Overlay: rgba(255, 255, 255, 0.1) (Glassmorphism)
+- Primary Accent (Profit): #00f2fe -> #4facfe (Cyan-Blue Gradient)
+- Secondary Accent (Buy/Sell): #f093fb -> #f5576c (Pink-Red Gradient)
+- Text Primary: #ffffff (White)
+- Text Secondary: #e0e0e0 (Light Gray)
+- Card Border: rgba(255, 255, 255, 0.2)
+
+Text Properties:
+- Title: 2.5rem, Font-weight 700, Letter-spacing -1px
+- Body: 1rem, Line-height 1.6
+- Labels: 0.8rem, Uppercase, Bold, Letter-spacing 2px
+
+Visual Effects:
+- Backdrop Filter: blur(15px)
+- Box Shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37)
+- Border Radius: 20px

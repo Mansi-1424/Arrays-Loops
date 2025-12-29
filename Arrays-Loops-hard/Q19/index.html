@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>App Usage Analytics</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>📱 App Usage Analytics</h1>
+        <p class="subtitle">
+            Track total screen time from daily usage data
+        </p>
+
+        <div class="input-card">
+            <label>Enter daily app usage (in hours)</label>
+            <input type="text" id="usageInput" placeholder="Example: 1.5, 2, 0.5, 3, 4, 1" />
+            <button id="calculateBtn">Calculate Usage</button>
+        </div>
+
+        <div class="result-card">
+            <h2>Usage Summary</h2>
+            <div id="output">Awaiting usage data...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

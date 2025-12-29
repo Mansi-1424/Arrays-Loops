@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique Visitor Identifier</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Unique Visitor Identifier</h1>
+            <p>Add visitor names and identify who visited exactly once today.</p>
+        </header>
+
+        <section class="card input-section">
+            <div class="input-group">
+                <label for="visitorName">Add Visitor Name</label>
+                <div class="input-with-button">
+                    <input type="text" id="visitorName" placeholder="Enter visitor name (e.g., Guest_A)">
+                    <button id="addVisitorBtn" class="add-btn">+ Add</button>
+                </div>
+                <span class="hint">Type a visitor name and click "Add" or press Enter</span>
+            </div>
+            
+            <div class="visitor-log-section">
+                <div class="section-header">
+                    <h3>Today's Visitor Log</h3>
+                    <div class="log-count">
+                        <span id="logCount">0 visitors</span>
+                        <button id="clearLogBtn" class="clear-btn">Clear All</button>
+                    </div>
+                </div>
+                
+                <div class="visitor-log-container" id="visitorLogContainer">
+                    <!-- Visitor items will be added here dynamically -->
+                    <div class="empty-state">
+                        <i>No visitors added yet. Start by adding names above.</i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button id="solveBtn" class="primary-btn">Identify Unique Visitors</button>
+                <button id="resetBtn" class="secondary-btn">Reset Analysis</button>
+            </div>
+        </section>
+
+        <section class="card result-section" id="resultSection" style="display: none;">
+            <div class="result-header">
+                <h2>Analysis Result</h2>
+                <span class="badge" id="visitorBadge">Checking...</span>
+            </div>
+
+            <div class="output-text">
+                <p id="resultText">Analyzing visitor data...</p>
+            </div>
+
+            <div class="analysis-details">
+                <h3>Visitor Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalVisitors">0</div>
+                        <div class="stat-label">Total Entries</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="uniqueVisitors">0</div>
+                        <div class="stat-label">Unique Visitors</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="singleTimeVisitors">0</div>
+                        <div class="stat-label">One-Time Visitors</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="mostFrequent">0</div>
+                        <div class="stat-label">Most Frequent</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="visualizer" id="visualizer">
+                <!-- Analysis results will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

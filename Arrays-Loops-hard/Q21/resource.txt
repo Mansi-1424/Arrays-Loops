@@ -1,0 +1,57 @@
+PROJECT RESOURCES & DESIGN REFERENCES
+
+Font Family:
+- Primary Font: Inter
+- Source: Google Fonts
+- Weights Used: 400 (Regular), 600 (Semi-Bold), 800 (Extra-Bold)
+
+Color Palette:
+- Background Gradient:
+  - #020617 (Dark Navy)
+  - #0f172a (Deep Blue)
+- Card Background:
+  - rgba(30, 41, 59, 0.85)
+  - rgba(15, 23, 42, 0.9)
+- Accent Blue:
+  - #38bdf8
+  - #22d3ee
+- Success Green:
+  - #4ade80
+- Error Red:
+  - #f87171
+- Text Light:
+  - #e5e7eb
+  - #f8fafc
+
+Text Properties:
+- Headings:
+  - Font Weight: 800
+  - Text Align: Center
+- Subtitles:
+  - Font Size: 0.9rem
+  - Opacity: 0.7
+- Body Text:
+  - Font Size: 0.95rem
+  - Line Height: 1.6 – 1.7
+
+UI Effects:
+- Glassmorphism:
+  - Semi-transparent backgrounds
+  - Backdrop blur
+- Animations:
+  - Slide-up entry animation
+  - Popup scale & fade animation
+  - Hover lift effects
+- Shadows:
+  - Soft, deep shadows for depth
+  - Glow effects on buttons
+
+Layout:
+- Centered card layout
+- Fixed width container (~460px)
+- Rounded corners (18px – 26px)
+
+Interaction Design:
+- Hover transitions on panels and buttons
+- Animated popup feedback
+- Clear success and error visual states

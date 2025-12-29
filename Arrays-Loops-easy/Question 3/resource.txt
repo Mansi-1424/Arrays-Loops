@@ -1,0 +1,30 @@
+Topic: Add Element at Beginning of an Array – UI Styling Reference
+
+-----------------------------------------
+Font Properties Used
+-----------------------------------------
+- Font family for consistent text appearance
+- Font size adjustments for better readability
+- Font weight to highlight important text
+- Text alignment to center content visually
+
+-----------------------------------------
+Color Usage
+-----------------------------------------
+- Light background gradient for a soft page appearance
+- White background for content container
+- Primary blue color for buttons and highlights
+- Dark shades for headings and text
+- Lighter gray tones for secondary text
+
+-----------------------------------------
+Text & Visual Feedback
+-----------------------------------------
+- Text color contrast for readability
+- Hover color change on buttons to indicate interaction
+- Focus styling on input fields for user guidance
+- Consistent spacing between text elements
+
+
+
+

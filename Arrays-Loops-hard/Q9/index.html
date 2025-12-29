@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker Audit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Expense Tracker Audit</h1>
+            <p>Locate the contiguous period matching your target budget.</p>
+        </header>
+
+        <section class="card input-section">
+            <div class="double-input">
+                <div class="input-group">
+                    <label for="arrayInput">Daily Expenses </label>
+                    <input type="text" id="arrayInput" placeholder="e.g., 1, 4, 20, 3, 10, 5"
+                        value="1, 4, 20, 3, 10, 5">
+                </div>
+                <div class="input-group small">
+                    <label for="targetInput">Target Sum</label>
+                    <input type="number" id="targetInput" placeholder="33" value="33">
+                </div>
+            </div>
+            <button id="solveBtn" class="primary-btn">Identify Budget Window</button>
+        </section>
+
+        <section class="card result-section" id="resultSection" style="display: none;">
+            <div class="result-header">
+                <h2>Audit Result</h2>
+                <span class="badge" id="rangeBadge">Range: Not Found</span>
+            </div>
+
+            <div class="output-content">
+                <div class="visualizer" id="visualizer">
+                    <!-- Expense blocks will be injected here -->
+                </div>
+                <p id="resultText">Scan the stream to find matches.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Threshold Alert System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="alert-system">
+        <h1>🚨 Sensor Safety Monitor</h1>
+        <p class="subtitle">Real-time threshold breach detection</p>
+
+        <div class="input-panel">
+            <label>Enter sensor readings</label>
+            <input type="text" id="sensorInput" placeholder="Example: 45, 52, 60, 49" />
+
+            <label>Enter safe limit</label>
+            <input type="number" id="limitInput" placeholder="Example: 55" />
+
+            <button id="checkBtn">Run Safety Scan</button>
+        </div>
+
+        <div class="status-panel">
+            <h2>System Status</h2>
+            <div id="output">Waiting for sensor data...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

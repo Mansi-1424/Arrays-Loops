@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Queue Cleaner</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="app">
+        <h1>Payment Queue Cleaner</h1>
+        <p class="subtitle">Zero-value transactions are moved to the end</p>
+
+        <input type="text" id="inputData" placeholder="Enter amounts (e.g. 120, 0, 450, 0, 300)">
+
+        <button id="cleanBtn">Clean Transactions</button>
+
+        <div class="result">
+            <h3>Processed Queue</h3>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

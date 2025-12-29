@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courier Optimizer | SwiftDeliver</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto+Mono:wght@500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Courier Optimizer</h1>
+            <p>Calculate the minimum jumps required to reach the final delivery hub.</p>
+        </header>
+
+        <section class="card">
+            <div class="input-group">
+                <label for="hubRanges">Hub Delivery Ranges (comma-separated):</label>
+                <input type="text" id="hubRanges" value="2, 3, 1, 1, 4" placeholder="e.g. 2, 3, 1, 1, 4">
+                <div class="actions">
+                    <button id="optimizeBtn" class="btn-primary">Optimize Route</button>
+                    <button id="randomizeBtn" class="btn-secondary">Random Hubs</button>
+                </div>
+            </div>
+
+            <div class="visualization">
+                <div id="hubList" class="hubs-container">
+                    <!-- Hubs will be rendered here -->
+                </div>
+            </div>
+
+            <div class="result-panel" id="resultPanel">
+                <div class="result-card">
+                    <span class="label">Minimum Jumps</span>
+                    <h2 id="jumpCount">0</h2>
+                </div>
+                <p id="pathInfo" class="path-details">Press optimize to see the route.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 SwiftDeliver Logistics Solutions</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

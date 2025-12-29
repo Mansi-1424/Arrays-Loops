@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Budget Limit Check</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="budget-app">
+        <h1>💸 Budget Monitor</h1>
+        <p class="subtitle">Track spending before it goes out of control</p>
+
+        <div class="input-section">
+            <label>Enter your expenses (comma separated)</label>
+            <input type="text" id="expenseInput" placeholder="Example: 1200, 450, 300, 900" />
+
+            <label>Enter your budget</label>
+            <input type="number" id="budgetInput" placeholder="Example: 2500" />
+
+            <button id="checkBtn">Check Budget</button>
+        </div>
+
+        <div class="result-section">
+            <h2>Budget Status</h2>
+            <div id="result">Waiting for data...</div>
+        </div>
+    </div>
+
+    <div class="budget-popup-overlay" id="budgetPopup">
+  <div class="budget-popup" id="budgetPopupBox">
+    <h2 id="budgetPopupTitle"></h2>
+    <p id="budgetPopupText"></p>
+    <button id="closeBudgetPopup">Close</button>
+  </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

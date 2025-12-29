@@ -1,0 +1,48 @@
+Binary Pattern Analyzer – UI Resource Guide
+
+----------------------------------------
+VISUAL DESIGN
+----------------------------------------
+- Card-based layout for clear content separation
+- Center-aligned application container
+- Rounded corners for modern appearance
+- Soft shadows for depth and focus
+- Square data blocks for consistent visualization
+- Responsive layout using Flexbox
+
+----------------------------------------
+COLOR USAGE
+----------------------------------------
+- Primary Color: Indigo (#6366f1)
+- Light Primary Variant for hover states
+- Background Color: Light slate (#f8fafc)
+- Card Background: White (#ffffff)
+- Border Color: Soft gray (#e2e8f0)
+- Accent Highlight: Indigo for active elements
+- Muted Text Color: Gray-blue (#64748b)
+
+----------------------------------------
+FONT PROPERTIES
+----------------------------------------
+- Primary Font: Inter
+  - Used for headings, labels, and general text
+  - Font weights: 400, 600, 700
+
+- Monospace Font: Roboto Mono
+  - Used for binary values and input fields
+  - Improves numerical readability
+
+----------------------------------------
+TEXT PROPERTIES
+----------------------------------------
+- Headings: Large size, bold weight
+- Labels: Medium size with semi-bold weight
+- Result text: Extra-large size with heavy weight
+- Status text: Small size with muted color
+- Uppercase styling for result labels
+- Letter spacing applied for emphasis
+
+----------------------------------------
+SUMMARY
+----------------------------------------
+This resource focuses only on UI presentation, typography, and color styling used in the Binary Pattern Analyzer project.

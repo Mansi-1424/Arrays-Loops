@@ -1,0 +1,22 @@
+Font Family:
+- Headings: 'Outfit', sans-serif (Weights: 600, 700)
+- Body: 'Inter', sans-serif (Weights: 400, 500)
+
+Color Palette:
+- Accent 1: Vivid Purple (#8b5cf6)
+- Accent 2: Soft Indigo (#6366f1)
+- Accent 3: Deep Magenta (#d946ef)
+- Background: Black Hole Gradient (#09090b / #1e1b4b)
+- Card BG: rgba(30, 27, 75, 0.4)
+- Text Primary: #f9fafb
+- Text Secondary: #a1a1aa
+
+Text Properties:
+- Headings: Weight 700, Letter Spacing 1px, Text-shadow (subtle)
+- Body: Weight 400, Line Height 1.7
+- Interactive: Weight 600, Hover contrast increase
+
+UI Style:
+- Glassmorphism: Backdrop filter blur (30px), Purple-tinted border (rgba(139, 92, 246, 0.3))
+- Shadow: 0 15px 50px rgba(0, 0, 0, 0.6)
+- Animations: Cosmic glow effects, smooth transitions for results
